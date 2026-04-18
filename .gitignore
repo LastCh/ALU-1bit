@@ -1,0 +1,49 @@
+# Quartus Prime generated databases and build outputs
+**/db/
+**/incremental_db/
+**/output_files/
+**/greybox_tmp/
+**/simulation/
+**/sim/
+
+# Quartus workspace and temporary files
+*.qws
+*.bak
+*.orig
+*.tmp
+*.temp
+*.log
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sof
+*.pof
+*.cdf
+*.sld
+*.qmsg
+*.srf
+*.dpf
+*.qdf
+*.qws
+*.qarlog
+
+# ModelSim / Questa generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vcd
+*.fst
+*.ghw
+
+# Editor and OS files
+.vscode/
+.idea/
+.vs/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
